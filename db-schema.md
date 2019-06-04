@@ -10,7 +10,7 @@ all data should have (create_at)
 |product_name|string|
 |thumbnail_url|string|
 |thumbnail_description|string|
-|main_image_url|string|
+|main_image_urls|list of string|
 |main_description|string|
 
 
