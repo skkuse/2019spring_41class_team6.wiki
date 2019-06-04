@@ -18,7 +18,8 @@ Products
 |detail_images|array of string|
 |price|number|
 
-### User
+User
+----
 
 *can be modified*
 
@@ -28,7 +29,8 @@ Products
 |email|string|
 |password|string|
 
-### Transactions
+Transactions
+------------
 
 *can be modified*
 
