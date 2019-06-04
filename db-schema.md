@@ -7,11 +7,16 @@ all data should have 'created_at'
 |key|type of value|
 |:----------:|:---------------:|
 |created_at|timestamp|
-|product_name|string|
-|thumbnail_url|string|
+|name|string|
+|thumbnail|string|
 |thumbnail_description|string|
-|main_image_urls|list of string|
+|main_images|list of string|
 |main_description|string|
-
+|detail_images|list of string|
 
 ### User
+|key|type of value|
+|:----------:|:---------------:|
+|created_at|timestamp|
+|email|string|
+|password|string|
