@@ -3,7 +3,7 @@
 
 *all data should have 'created_at'*
 
-### Product
+### Products
 |key|type of value|
 |:----------:|:---------------:|
 |created_at|timestamp|
