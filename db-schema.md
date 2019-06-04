@@ -27,3 +27,13 @@
 |created_at|timestamp|
 |email|string|
 |password|string|
+
+### Transactions
+
+*can be modified*
+
+|key|type of value|
+|:----------:|:---------------:|
+|created_at|timestamp|
+|product_id|string|
+|user_id|string|
