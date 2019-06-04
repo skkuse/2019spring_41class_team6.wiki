@@ -1,8 +1,8 @@
 # Dillinger
 ### git guide
 
-This is written on the basis of cli.
-If you use gui, you only need to refer to the order and options.
+This is written on the basis of CLI.
+If you use GUI, you only need to refer to the order and options.
 
 ##### lint
 ```sh
