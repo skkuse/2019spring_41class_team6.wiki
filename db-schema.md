@@ -13,6 +13,7 @@
 |main_images|list of string|
 |main_description|string|
 |detail_images|list of string|
+|price|number|
 
 ### User
 |key|type of value|
