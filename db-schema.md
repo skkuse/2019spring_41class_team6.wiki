@@ -1,4 +1,4 @@
-##db schema
+# db schema
 
 all keys must be named in camel case (ex> key_name)
 all data should have 'created_at'
