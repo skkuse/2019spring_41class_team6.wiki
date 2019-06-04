@@ -1,7 +1,7 @@
 ##db schema
 
 all keys must be named in camel case (key_name)
-all data should have 'create_at'
+all data should have 'created_at'
 
 ### Product
 |key|type of value|
