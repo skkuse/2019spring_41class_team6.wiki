@@ -1,7 +1,7 @@
 
 *all keys must be named in snake case (ex> key_name)*
 
-*all data should have 'created_at'*
+*all data should have `created_at`
 
 ### Products
 
