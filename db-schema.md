@@ -4,6 +4,7 @@
 *all data should have 'created_at'*
 
 ### Products
+**can be modified**
 |key|type of value|
 |:----------:|:---------------:|
 |created_at|timestamp|
@@ -16,6 +17,7 @@
 |price|number|
 
 ### User
+**can be modified**
 |key|type of value|
 |:----------:|:---------------:|
 |created_at|timestamp|
