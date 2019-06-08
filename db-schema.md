@@ -10,7 +10,7 @@ Products
 |key|type of value|
 |:----------:|:---------------:|
 |created_at|timestamp|
-|name|string|
+|title|string|
 |thumbnail|string|
 |thumbnail_description|string|
 |main_images|array of string|
