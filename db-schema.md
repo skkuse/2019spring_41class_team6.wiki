@@ -26,7 +26,7 @@ User
 |key|type of value|
 |:----------:|:---------------:|
 |created_at|timestamp|
-|email|string|
+|id|string|
 |password|string|
 
 Transactions
