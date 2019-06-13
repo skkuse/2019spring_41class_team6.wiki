@@ -27,8 +27,9 @@ User
 |:----------:|:---------------:|
 |created_at|timestamp|
 |id|string|
-|password|string|
-
+|Nickname|string|
+|Address|string|
+|PhoneNumber|string|
 Transactions
 ------------
 
