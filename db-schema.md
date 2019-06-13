@@ -30,6 +30,7 @@ User
 |Nickname|string|
 |Address|string|
 |PhoneNumber|string|
+
 Transactions
 ------------
 
